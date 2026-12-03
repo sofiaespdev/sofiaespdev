@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F4A7C3&height=180&section=header&text=Hi%2C%20I%27m%20Sofia&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=Backend%20Developer%20%E2%80%A2%20Systems%20Development%20Student&descSize=16&descAlignY=62" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F4A7C3&height=200&section=header&text=Hi%2C%20I%27m%20Sofia&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Systems%20Development%20Student&descSize=18&descAlignY=58" width="100%" />
 
-*✦ Turning ideas into code, with a touch of design ✦*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D63384&center=true&vCenter=true&width=520&lines=Turning+ideas+into+code;Passionate+about+technology+and+design;Always+learning+something+new" alt="Typing SVG" />
 
 <br/>
 
@@ -11,16 +11,15 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F8BBD0&height=3&section=header" width="100%" />
+---
 
 ## 🌸 About me
 
 - 🌱 Studying systems development at ETEC
 - 🎯 Focused on backend development
-- 🎮 Into games and technology
-- 💬 Feel free to talk to me about any of it!
+- 💬 Feel free to talk to me about games and technology
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F8BBD0&height=3&section=header" width="100%" />
+---
 
 ## 🛠️ Technologies
 
@@ -34,7 +33,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F8BBD0&height=3&section=header" width="100%" />
+---
 
 ## 📊 Most used languages
 
@@ -44,7 +43,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=F8BBD0&height=3&section=header" width="100%" />
+---
 
 ## 📈 GitHub stats
 
@@ -54,8 +53,10 @@
 
 </div>
 
+---
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F4A7C3&height=90&section=footer&text=Thanks%20for%20visiting%20%E2%9C%A8&fontSize=20&fontColor=FFFFFF&fontAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F4A7C3&height=100&section=footer" width="100%" />
 
 </div>
