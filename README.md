@@ -5,21 +5,30 @@
 </div>
 
 <br>
+# *About me*
+
+
+### - *Backend-focused, Proficient in Java and JavaScript. Constantly exploring ways to solve complex problems through algorithmic thinking.*
+<br>
 <br>
 
 <div align="center">
 
+<br>
+
   
-  ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sofiaespdev&theme=date_night&animation=sequence)
-  ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sofiaespdev&theme=date_night&animation=sequence)
-  ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sofiaespdev&theme=date_night&animation=sequence)
-  ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sofiaespdev&theme=date_night&animation=sequence&utcOffset=0)
-  ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sofiaespdev&theme=date_night&animation=sequence)
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=sofiaespdev&rank_icon=percentile&custom_title=GitHub%20Stats&include_all_commits=true&theme=rose)](https://github-stats-extended.vercel.app/api?username=sofiaespdev&rank_icon=percentile&custom_title=GitHub%20Stats&include_all_commits=true&theme=rose)
+   
+  ![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=sofiaespdev&hide_title=true&langs_count=4&theme=rose)
+
+  
+  
 
 </div>
+<br>
+<br>
 
-<br>
-<br>
+
 
 <picture>
   <img align="left" width="150" height="150 "src="https://i.postimg.cc/t417LkdM/1000133952.png">
@@ -52,5 +61,3 @@
   [![Linkedin](https://img.shields.io/badge/linkedin-D97785?style=for-the-badge&logoColor=FFFFFF)](https://www.linkedin.com/in/sofia-esperança-lourenço-4a52a2410/)
 
 </div>
-
-
