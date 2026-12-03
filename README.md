@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F4A7C3&height=160&section=header&text=Hi%2C%20I%27m%20Sofia&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Systems%20Development%20Student&descSize=16&descAlignY=58" width="100%" />
+# 🌸 Hi, I'm Sofia 🌸
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D63384&center=true&vCenter=true&width=520&lines=Turning+ideas+into+code;Passionate+about+technology+and+design;Always+learning+something+new" alt="Typing SVG" />
+**Backend Developer • Systems Development Student**
+
+*Turning ideas into code, with a touch of design.*
 
 <br/>
 
@@ -57,6 +59,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F4A7C3&height=100&section=footer" width="100%" />
+🌸 Thanks for visiting! 🌸
 
 </div>
