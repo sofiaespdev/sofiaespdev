@@ -1,63 +1,62 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=D97785&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/> 
+<div align="center">
 
-<div align="center" width="100%">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=90&color=D97785&center=true&vCenter=true&multiline=true&repeat=false&width=435&lines=hii%2C+i'm+Sofia!;currently+studying+systems+development++at+ETEC" alt="Typing SVG" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F4A7C3&height=200&section=header&text=Hi%2C%20I%27m%20Sofia&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Systems%20Development%20Student&descSize=18&descAlignY=58" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D63384&center=true&vCenter=true&width=520&lines=Turning+ideas+into+code;Passionate+about+technology+and+design;Always+learning+something+new" alt="Typing SVG" />
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-D63384?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in)
+[![Email](https://img.shields.io/badge/Email-F06292?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sofiaesp.dev@gmail.com)
+
 </div>
 
-<br>
-# *About me*
+---
 
+## 🌸 About me
 
-### - *Backend-focused, Proficient in Java and JavaScript. Constantly exploring ways to solve complex problems through algorithmic thinking.*
-<br>
-<br>
+- 🌱 Studying systems development at ETEC
+- 🎯 Focused on backend development
+- 💬 Feel free to talk to me about games and technology
+
+---
+
+## 🛠️ Technologies
 
 <div align="center">
 
-<br>
-
-  
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=sofiaespdev&rank_icon=percentile&custom_title=GitHub%20Stats&include_all_commits=true&theme=rose)](https://github-stats-extended.vercel.app/api?username=sofiaespdev&rank_icon=percentile&custom_title=GitHub%20Stats&include_all_commits=true&theme=rose)
-   
-  ![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=sofiaespdev&hide_title=true&langs_count=4&theme=rose)
-
-  
-  
+![HTML5](https://img.shields.io/badge/HTML5-F06292?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-EC407A?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F4A7C3?style=for-the-badge&logo=javascript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-D63384?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-E91E63?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
-<br>
-<br>
 
+---
 
-
-<picture>
-  <img align="left" width="150" height="150 "src="https://i.postimg.cc/t417LkdM/1000133952.png">
-</picture>
-
-<picture>
-  <img align="right" width="150" height="150" alt="1000133951" src="https://github.com/user-attachments/assets/25374cf7-59e6-4087-8845-60a39cc3bcb0" />
-</picture>
-
-<div align="center" style="display: inlineblock"><br>
-  
-  <img width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg">
-  <img width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg">
-  <img width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg">
-  <img width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Arduino.svg">
-  <img width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg">
-  <img width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Java-Dark.svg">
-</div>
-
-<br>
-<br>
+## 📊 Most used languages
 
 <div align="center">
-  
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=1000&pause=90&color=D97785&center=true&vCenter=true&multiline=true&repeat=false&width=435&lines=contact+me!" alt="Typing SVG" /></a>
 
-  <br>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sofiaespdev&layout=compact&langs_count=8&hide_border=true&bg_color=FFF0F5&title_color=D63384&text_color=6B4C5A" alt="Most used languages" />
 
-  [![Gmail](https://img.shields.io/badge/Gmail-D97785?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:sofiaesp.dev@gmail.com)
-  [![Linkedin](https://img.shields.io/badge/linkedin-D97785?style=for-the-badge&logoColor=FFFFFF)](https://www.linkedin.com/in/sofia-esperança-lourenço-4a52a2410/)
+</div>
+
+---
+
+## 📈 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sofiaespdev&show_icons=true&hide_border=true&bg_color=FFF0F5&title_color=D63384&text_color=6B4C5A&icon_color=F06292&ring_color=D63384" alt="GitHub stats" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F4A7C3&height=100&section=footer" width="100%" />
 
 </div>
