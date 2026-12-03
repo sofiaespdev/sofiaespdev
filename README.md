@@ -1,11 +1,9 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=F4A7C3&height=160&section=header&text=Hi%2C%20I%27m%20Sofia&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Systems%20Development%20Student&descSize=16&descAlignY=58" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D63384&center=true&vCenter=true&width=520&lines=Turning+ideas+into+code;Passionate+about+technology+and+design;Always+learning+something+new" alt="Typing SVG" />
-
 <br/>
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D63384&center=true&vCenter=true&width=520&height=28&lines=Turning+ideas+into+code;Passionate+about+technology+and+design;Always+learning+something+new" alt="Typing SVG" />
+<br/>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-D63384?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in)
 [![Email](https://img.shields.io/badge/Email-F06292?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sofiaesp.dev@gmail.com)
 
