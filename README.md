@@ -39,7 +39,7 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOFIAESPDEV&layout=compact&langs_count=8&hide_border=true&bg_color=FFF0F5&title_color=D63384&text_color=6B4C5A" alt="Most used languages" />
+<img height="180" src="https://github-readme-stats-lake-eight-18.vercel.app/api/top-langs/?username=sofiaespdev&layout=compact&langs_count=8&hide_border=true&bg_color=FFF0F5&title_color=D63384&text_color=6B4C5A" alt="Most used languages" />
 
 </div>
 
@@ -49,7 +49,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SOFIAESPDEV&show_icons=true&hide_border=true&bg_color=FFF0F5&title_color=D63384&text_color=6B4C5A&icon_color=F06292&ring_color=D63384" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats-lake-eight-18.vercel.app/api?username=sofiaespdev&show_icons=true&hide_border=true&bg_color=FFF0F5&title_color=D63384&text_color=6B4C5A&icon_color=F06292&ring_color=D63384" alt="GitHub stats" />
 
 </div>
 
