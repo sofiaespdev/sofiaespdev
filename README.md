@@ -1,10 +1,8 @@
 <div align="center">
 
-# 🌸 Hi, I'm Sofia 🌸
+<img src="https://capsule-render.vercel.app/api?type=soft&color=F4A7C3&height=180&section=header&text=Hi%2C%20I%27m%20Sofia&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=Backend%20Developer%20%E2%80%A2%20Systems%20Development%20Student&descSize=16&descAlignY=62" width="100%" />
 
-**Backend Developer • Systems Development Student**
-
-*Turning ideas into code, with a touch of design.*
+*✦ Turning ideas into code, with a touch of design ✦*
 
 <br/>
 
@@ -13,15 +11,16 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F8BBD0&height=3&section=header" width="100%" />
 
 ## 🌸 About me
 
 - 🌱 Studying systems development at ETEC
 - 🎯 Focused on backend development
-- 💬 Feel free to talk to me about games and technology
+- 🎮 Into games and technology
+- 💬 Feel free to talk to me about any of it!
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F8BBD0&height=3&section=header" width="100%" />
 
 ## 🛠️ Technologies
 
@@ -35,7 +34,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F8BBD0&height=3&section=header" width="100%" />
 
 ## 📊 Most used languages
 
@@ -45,7 +44,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F8BBD0&height=3&section=header" width="100%" />
 
 ## 📈 GitHub stats
 
@@ -55,10 +54,8 @@
 
 </div>
 
----
-
 <div align="center">
 
-🌸 Thanks for visiting! 🌸
+<img src="https://capsule-render.vercel.app/api?type=soft&color=F4A7C3&height=90&section=footer&text=Thanks%20for%20visiting%20%E2%9C%A8&fontSize=20&fontColor=FFFFFF&fontAlignY=60" width="100%" />
 
 </div>
